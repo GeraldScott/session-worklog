@@ -1,0 +1,12 @@
+{
+  "name": "session-worklog",
+  "description": "The session-worklog plugin: a human-curated WORKLOG.md for every repo.",
+  "owner": { "name": "Gerald O'Sullivan" },
+  "plugins": [
+    {
+      "name": "session-worklog",
+      "source": "./",
+      "description": "A short, human-curated, append-only WORKLOG.md per repo, read at session start and drafted on \"log this session\"."
+    }
+  ]
+}

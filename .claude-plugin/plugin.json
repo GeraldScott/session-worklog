@@ -1,0 +1,20 @@
+{
+  "name": "session-worklog",
+  "version": "0.1.0",
+  "description": "A short, human-curated, append-only WORKLOG.md per repo: the agent reads the newest entry at session start and drafts the next one when you say \"log this session\".",
+  "author": {
+    "name": "Gerald O'Sullivan"
+  },
+  "repository": "https://github.com/GeraldScott/session-worklog",
+  "license": "MIT",
+  "keywords": [
+    "worklog",
+    "session",
+    "handoff",
+    "memory",
+    "devlog"
+  ],
+  "network": {
+    "hosts": []
+  }
+}
